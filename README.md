@@ -1,4 +1,4 @@
-# Tasking-agent
+# ToolCall Gate 
 
 A small, single-node RAG control plane. The caller supplies `retrieve(query)`,
 `generate(query, chunks)`, and `version()`; the deterministic governor applies
