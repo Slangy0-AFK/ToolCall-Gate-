@@ -297,6 +297,8 @@ This tool is one of nine that run as one system. Each sits in the path of an AI 
 - **AuditTrail** — the evidence layer; records events in order so results can be verified.
 - **ProofGate Core** — the frame that wires the nine together.
 
+**Speed, measured December 31, 2026:** ContextWindow streamed 1,000,000 positions in 11.17 s (89,536 positions/s, peak memory 387 MB). Speed vs full-causal attention: 1.80x at 2,048 · 5.05x at 4,096 · 8.37x at 8,192 · 22.49x at 16,384.
+
 ## Measured results
 
 Full-stack run, December 31, 2026 — all nine tools in one process over a 1,000,000-position stream: ToolCall Gate handled 413 action proposals at a mean of 81.9 ms per execution (database and hash-chain writes); 389 released, 24 held. Its chain verified true in 4.5 ms.
